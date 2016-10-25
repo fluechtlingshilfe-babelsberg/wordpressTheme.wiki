@@ -4,9 +4,13 @@ Repo auf euren PC auschecken:
 `git clone EUER_USER_NAME@fluechtlingshilfe-babelsberg.de:/opt/git/wp-theme.git`
 
 Auf dem Server das Theme commiten:
+
 1. Nur mit eurem eigenen user commiten!
+
 2. `git add -A`
+
 3. `git commit -m "MESSAGE"`
+
 4. `git push origin master`
 
 Fragen gerne an Jakob Braun.
