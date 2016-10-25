@@ -4,8 +4,9 @@ Passwort ändern:
 `passwd`
 
 ## E-Mails
-Weiterleitungen:
+### Weiterleitungen:
 Datei bearbeiten:
 `nano /etc/postfix/virtual`
+
 danach ausführen:
 `postmap /etc/postfix/virtual`
