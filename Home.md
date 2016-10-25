@@ -1,6 +1,6 @@
 Welcome to the flueba wiki!
 
-[Webserver]
+[[Webserver]]
 
 Running on this Server:
 * wordpress-website
