@@ -1,0 +1,2 @@
+info-AG@fluechtlingshilfe-babelsberg.de wird direkt von Postfix behandelt. Die Weiterleitung steht in `/etc/postfix/virtual`.
+Wenn ihr da etwas ändert, müsst ihr danach `postmap /etc/postfix/virtual`  aufrufen.
