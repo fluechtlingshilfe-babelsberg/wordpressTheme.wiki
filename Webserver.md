@@ -1,11 +1,11 @@
-login mit ssh DEIN-NAME@fluechtlingshilfe-babelsberg.de
+login mit `ssh NAME@fluechtlingshilfe-babelsberg.de`
 
 Passwort ändern:
-passwd
+`passwd`
 
-== E-Mails ==
+## E-Mails
 Weiterleitungen:
 Datei bearbeiten:
-nano /etc/postfix/virtual
+`nano /etc/postfix/virtual`
 danach ausführen:
-postmap /etc/postfix/virtual
+`postmap /etc/postfix/virtual`
