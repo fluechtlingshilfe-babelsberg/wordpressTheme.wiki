@@ -8,5 +8,7 @@ Passwort ändern:
 Datei bearbeiten:
 `nano /etc/postfix/virtual`
 
+Syntax ist dabei `adresse@fluechtlingshilfe-babelsberg.de: empfaenger1@abc.de empfaenger2@abc.de`
+
 danach ausführen:
 `postmap /etc/postfix/virtual`
